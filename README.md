@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Banner Section  -->
-  <img src = "https://raw.githubusercontent.com/muhiburmahin/muhiburmahin/main/benner.jpg?v=1" alt="Md Muhibur Rahman Mahin Banner" width="100%">
+  <img src = "https://raw.githubusercontent.com/muhiburmahin/muhiburmahin/main/muhiburmahin.png?v=1" alt="Md Muhibur Rahman Mahin Banner" width="100%">
 
   <br/>
 
